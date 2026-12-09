@@ -17,13 +17,13 @@
 class Loopky < Formula
   desc "Headless Loopky client — create and manage Pubky flashcard decks from a terminal"
   homepage "https://github.com/jvsena42/loopky"
-  version "1.16.0"
+  version "1.16.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/jvsena42/loopky/releases/download/v#{version}/loopky-macos-aarch64"
-      sha256 "69ae354b81935d6da860ea159df0c1bf9a6e0d4c278fd926a08979b85cada2ed"
+      sha256 "5d9b10ce2a95caed66cf9dfd9eeaf5758fcb3d6247cc3dd1110dcf8a83bc3ffe"
     end
     on_intel do
       odie "loopky ships one macOS build and it is for Apple Silicon. See cli/README.md."
@@ -33,7 +33,7 @@ class Loopky < Formula
   on_linux do
     on_intel do
       url "https://github.com/jvsena42/loopky/releases/download/v#{version}/loopky-linux-x86-64"
-      sha256 "4ad34d8f72489e3bafec08fe1087ab003c1a78b2c716b7263ce2dcb05260f7e7"
+      sha256 "62734443906c444930d2f12c10bc2a34a63e4c839b6bb473f079c35a656d8939"
     end
     # Spelled out for the same reason as the Intel-Mac branch. Left off the end, this arch gets a
     # formula error about a missing `url` — Homebrew's words about our file, rather than ours
